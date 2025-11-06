@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About | Student Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>About Us</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+      <button id="logoutBtn">Logout</button>
+    </nav>
+  </header>
+
+  <section class="content">
+    <p>The Student Portal helps students register, log in, and explore academic content easily — all in one place!</p>
+  </section>
+
+  <script src="auth.js"></script>
+  <script>
+    auth.protectPage();
+    document.getElementById('logoutBtn').addEventListener('click', auth.logoutUser);
+  </script>
+</body>
+</html>
